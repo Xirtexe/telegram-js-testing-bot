@@ -3,7 +3,7 @@
   "version": "1.1.0",
   "main": "server.js",
   "scripts": {
-    "start": "pm2 start bot.js --name js-runner-bot",
+    "start": "pm2-runtime bot.js --name js-runner-bot",
     "stop": "pm2 kill",
     "restart": "pm2 restart js-runner-bot",
     "logs": "pm2 logs js-runner-bot"
